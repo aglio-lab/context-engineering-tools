@@ -150,6 +150,7 @@ Every entry links to a primary source—an official repository, product page, do
 | [Basic Memory](https://github.com/basicmachines-co/basic-memory) | 🟢 Open source | Basic Memory is a local-first knowledge and memory system that stores Markdown notes, builds semantic links, and exposes project context to MCP-compatible assistants. |
 | [OpenViking](https://github.com/volcengine/OpenViking) | 🟢 Open source | OpenViking is a context database for agents that organizes memories, resources, and skills in a filesystem-like hierarchy with retrieval and context-delivery interfaces. |
 | [MemSearch](https://github.com/zilliztech/memsearch) | 🟢 Open source | MemSearch is a Zilliz project for indexing conversational history and retrieving relevant memories for agents through a configurable extraction, storage, and search pipeline. |
+| [Decispher Memory](https://decispher.com/memory) | 🔒 Commercial | Decispher Memory stores personal, project, and company memories and supplies relevant records to coding agents through client hooks or MCP. |
 
 ## RAG and Retrieval Context
 
